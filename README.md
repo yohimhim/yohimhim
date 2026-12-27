@@ -17,7 +17,8 @@
 - **SE 419** – Software Tools for Large Scale Data Analysis
 - **SE 424** – AI-Enabled Software Engineering
 - **SE 492** – Senior Design II
----
+<hr>
+
 
 ## 📚 Courses Completed
 
