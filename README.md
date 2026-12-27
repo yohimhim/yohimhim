@@ -13,17 +13,20 @@
 ## 🚀 Currently Learning
 
 **At Iowa State University** 
-- **COM S 472** – Principles of Artificial Intelligence
-- **AI 201** – Introduction to Applied AI
-- **SE 329** – Software Project Management
-- **SE 409** – Software Requirements Engineering
-- **SE 491** – Senior Design
-
+- **COM S 474** – Introduction to Machine Learning
+- **SE 419** – Software Tools for Large Scale Data Analysis
+- **SE 424** – AI-Enabled Software Engineering
+- **SE 492** – Senior Design II
 ---
 
 ## 📚 Courses Completed
 
 ### Iowa State University
+- **COM S 472** – Principles of Artificial Intelligence
+- **AI 201** – Introduction to Applied AI
+- **SE 329** – Software Project Management
+- **SE 409** – Software Requirements Engineering
+- **SE 491** – Senior Design
 - **SE 421** – Software Analysis and Verification for Safety and Security 
 - **SE 317** – Software Testing 
 - **SE 339** – Software Architecture and Design
